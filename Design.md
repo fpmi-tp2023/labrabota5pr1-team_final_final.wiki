@@ -14,3 +14,10 @@
 
 ##### Таблица Artist
 
+##### Таблица Discs
+
+##### Таблица Operation
+
+##### Таблица Operation_details
+
+##### Таблица Operation_type
