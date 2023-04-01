@@ -33,3 +33,7 @@
 ##### Таблица Operation_type
 
 ![Структура таблицы Operation_type](https://github.com/fpmi-tp2023/labrabota5pr1-team_final_final/blob/wiki/wikidb/db_tables_info/operation_type/photo_2023-03-31_21-18-49.jpg)
+
+##### Таблица Login
+
+##### Таблица Role
